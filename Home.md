@@ -1,0 +1,13 @@
+# Wiki Page for Updates
+
+## 09.10.2021
+
+Created the webpage with a home page, a Latin Texts page, and a Latin Songs page. Also created a navigation menu that allows access to each of these pages while on the site. Lastly, I created a search bar that will be used to look up Latin words and give dictionary definitions, parts of speech, and a few other things. 
+
+I also found an application that looks up Latin words for when typed in, and I am trying to connect it to the search bar that I have created because I was able to find a database but the files are .GEN, .SEC, and .LAT, which I was unable to open. So, I am planning to just implement the already created application into the search bar, but it is taking me longer than I thought to connect them together. 
+
+From there, in the Latin Texts section, I plan to focus on Fronto who is a lesser known Latin author who we have recovered a series of letters and other miscellaneous pieces from. There will be the pieces that he wrote with a side-by-side English translation, and for any words that a person may be confused about, they should be able to look it up in the search bar.
+
+In the Latin Songs section, I was planning to focus on more modern songs that are in Latin such as "Laudate Dominum" by the metal band Helloween and others of the same variety with potentially links or videos of the songs themselves on the site. There would also be a side-by-side Latin and English Translation of the lyrics so that while listening, the user could understand what is being said.
+
+Finally, I'm not sure if I'm going to implement this, but I talked about "Google My Maps" with my Classics capstone professor, which allows you to mark places, create a pathway, and add certain elements to these marked places(I'm not totally sure of the mechanics yet, I apologize). But, I would track the places that Fronto sent his letters to and from, which would show areas he lived throughout his life and give more about him than just the pieces he left behind. 
