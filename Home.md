@@ -11,3 +11,9 @@ From there, in the Latin Texts section, I plan to focus on Fronto who is a lesse
 In the Latin Songs section, I was planning to focus on more modern songs that are in Latin such as "Laudate Dominum" by the metal band Helloween and others of the same variety with potentially links or videos of the songs themselves on the site. There would also be a side-by-side Latin and English Translation of the lyrics so that while listening, the user could understand what is being said.
 
 Finally, I'm not sure if I'm going to implement this, but I talked about "Google My Maps" with my Classics capstone professor, which allows you to mark places, create a pathway, and add certain elements to these marked places(I'm not totally sure of the mechanics yet, I apologize). But, I would track the places that Fronto sent his letters to and from, which would show areas he lived throughout his life and give more about him than just the pieces he left behind. 
+
+## 09.17.2021
+
+Updated the navigation bar with styling and added an about page with basic information. Adjusted some of the padding to make the site a bit cleaner looking. Still could not find a way to add the application into the search bar, but with the styling, there is an extra button that was added that I need to figure out how to remove. Unfortunately, I did not spend as much time on the code due to quizzes/tests this week, but I plan to figure out how to add the application to the search bar and add the "Google My Maps" feature to the website as well.
+
+I may drift away from doing the songs because they would bring the focus away from Fronto, but I still need to talk to my other Advisor to figure out if that would still be viable for the project. In addition, I plan to have some of the Latin Texts uploaded and I will begin to implement the side-by-side view of the Latin and English text when viewing individual texts. 
