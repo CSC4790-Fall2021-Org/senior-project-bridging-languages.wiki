@@ -35,3 +35,8 @@ This week I tried to focus on multiple ways to implement the dictionary using th
 ## 10.22.2021
 
 This week I worker on putting my Creating the carousels for my webpages. The first one was done on the home page and automatically cycles between photos to provide a more appealing home page with content relating to Fronto. I created the second carousel in the Latin Songs page because instead of embedding audio locally, I decided to use youtube videos because I felt that they would be easier to listen to with a background. This carousel only moves manually, so when listening to a song, you won't have to keep scrolling back to the original page just to see the content associated with it. Lastly, I worked more on the Custom Map that I am going to embed into the Map section however, I have not implemented that into the website because I only want to do so after I have most of the content finished. Next week, I hope to finally get the dictionary working as well as getting some of the Latin into the Texts page, so most of my code will likely be focused on style and making the webpage look cleaner. 
+
+
+## 10.29/30.2021
+
+Unfortunately, I did not get much done towards the project this week because I was supposed to take a Chemistry II Challenge Exam this morning which covers all the content in Chemistry II and I've been pretty stressed about it, which is also why I forgot to submit the update on time. Even worse, the test got rescheduled so my studying was for naught, and I'm fairly irritated because of it. I will make sure to get more work done on the project especially this weekend so that I will be in a much better place for my next update. Again, I apologize for my lack of work in class this week and it won't happen again.
