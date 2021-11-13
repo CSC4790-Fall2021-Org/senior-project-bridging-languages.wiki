@@ -41,10 +41,10 @@ This week I worker on putting my Creating the carousels for my webpages. The fir
 
 Unfortunately, I did not get much done towards the project this week because I was supposed to take a Chemistry II Challenge Exam this morning which covers all the content in Chemistry II and I've been pretty stressed about it, which is also why I forgot to submit the update on time. Even worse, the test got rescheduled so my studying was for naught, and I'm fairly irritated because of it. I will make sure to get more work done on the project especially this weekend so that I will be in a much better place for my next update. Again, I apologize for my lack of work in class this week and it won't happen again.
 
-##11/5-6/2021 (Late)
+## 11/5-6/2021 (Late)
 
 This week I focused on my custom google map and adding information pertaining to where Fronto was during his lifetime. Using the custom map software, I added three layers (One with information, one with pictures, and one with the path he took throughout his life) and added the beginning elements into it just to make sure it worked. I currently have three locations with his information as well as adding general information about the city because I think it works well with the custom map design. In the pictures, I detail elements from the Roman empire that were likely there during his time and give a short explanation of them. Additionally, I have worked on translating the Latin texts more, and am currently done with the first two letters and plan to finish the third by next check-in.
 
-##11/12/2021
+## 11/12/2021
 
 This week I focused on translating the third letter which is much longer than the other two, so it is taking a while. Additionally, I created two columns under the Latin Songs to have both the Greek and English translation. Lastly, because I felt as though the website wasn't bringing Fronto into the modern age as much as I wanted, I thought the game would help do this, so I wanted to create one where you would be delivering the letters that Fronto wrote. I worked with three.js to see if I could animate a game similar to paperboy for my site because I am using this language in a class, however, it would be much too difficult to create the game mechanics. Therefore, I have decided to use either ready maker or scratch to create the game, and am in the process of creating the sprites needed for paper boy to look as if it is set in ancient Rome as well as learning the basics of the game makers, but I don't expect it to be too hard.
