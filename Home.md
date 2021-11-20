@@ -48,3 +48,7 @@ This week I focused on my custom google map and adding information pertaining to
 ## 11/12/2021
 
 This week I focused on translating the third letter which is much longer than the other two, so it is taking a while. Additionally, I created two columns under the Latin Songs to have both the Greek and English translation. Lastly, because I felt as though the website wasn't bringing Fronto into the modern age as much as I wanted, I thought the game would help do this, so I wanted to create one where you would be delivering the letters that Fronto wrote. I worked with three.js to see if I could animate a game similar to paperboy for my site because I am using this language in a class, however, it would be much too difficult to create the game mechanics. Therefore, I have decided to use either ready maker or scratch to create the game, and am in the process of creating the sprites needed for paper boy to look as if it is set in ancient Rome as well as learning the basics of the game makers, but I don't expect it to be too hard.
+
+## 11/19/2021
+
+This week I worked primarily on translating the Latin letters because I am much father behind than I need to be for them. Additionally, I worked on creating the sprites for my FrontoBoy game and hope to have the game finished by next week. Lastly, I did the primary outline for my poster, but before submitting I will likely send you a copy so that I can make sure that I have the logistics/formatting correct before I actually have it turned in and printed.
