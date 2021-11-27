@@ -52,3 +52,7 @@ This week I focused on translating the third letter which is much longer than th
 ## 11/19/2021
 
 This week I worked primarily on translating the Latin letters because I am much father behind than I need to be for them. Additionally, I worked on creating the sprites for my FrontoBoy game and hope to have the game finished by next week. Lastly, I did the primary outline for my poster, but before submitting I will likely send you a copy so that I can make sure that I have the logistics/formatting correct before I actually have it turned in and printed.
+
+## 11/26/2021
+
+I did not get much done this week because of family, but I plan to do catch up tomorrow. I still have to finish up on FrontoBoy and then get the rest of my Latin translated, but again this should be done by the end of the weekend. I also plan to get my poster and slides in before coming back so it is one less thing to worry about.
